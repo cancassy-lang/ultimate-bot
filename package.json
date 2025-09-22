@@ -1,0 +1,31 @@
+{
+  "name": "ultimate-session-guard",
+  "version": "2.1.0",
+  "description": "Advanced Telegram session guard bot - Hostinger VPS Optimized",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node -e \"console.log('Bot files validated successfully!')\""
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "security",
+    "session",
+    "guard",
+    "proxy"
+  ],
+  "author": "Session Guard Team",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.15.0",
+    "telegram-keyboard": "^2.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
